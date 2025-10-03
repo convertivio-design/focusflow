@@ -1,0 +1,6 @@
+{
+  "name": "Focus Flow AI Dashboard",
+  "description": "A minimalist, AI-powered productivity dashboard that seamlessly integrates with your workflow to eliminate distractions and proactively assist you. It features an AI-curated task list and context-aware actions to move from planning to execution in a single click.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
